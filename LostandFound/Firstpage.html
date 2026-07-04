@@ -4,72 +4,327 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lost & Found Portal</title>
+
     <link rel="stylesheet" href="Firstpage.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
-    <header class="navbar">
-        <div class="logo">Lost & Found</div>
-        <nav class="nav-links">
-            <a href="Home.html" class="nav-item">Home</a>
-            
-            
-            <a href="ContactUs.html" class="nav-item">Contact</a>
-            <a href="adminpanel.html"class="nav-item">Admin</a>
-            <a href="feedback3.html" class="nav-item">Feedback</a> 
-            <a href="login.html" class="nav-item">Login</a>
-            <a href="signUp.html" class="nav-item">Sign up</a> 
-            
-        </nav>
-        <div class="hamburger" id="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Lost & Found
         </div>
-    </header>
+        
 
-    <main>
-        <section class="hero-section">
-            <div class="hero-content">
-                <h1>Lost and Found</h1>
-                <p>A simple and efficient way to report and recover your lost or found items.</p>
-                <div class="cta-buttons">
-                <a href="Report.html">
-                    <button class="cta-btn lost-btn">  Report-items</button></a>
-                   
-                </di>
-            </div>
-            <div class="hero-image">
-                <img src="https://media.istockphoto.com/id/1474963602/photo/digital-chatbot-a-i-robot-application-conversation-assistant-ai-artificial-intelligence.jpg?s=612x612&w=0&k=20&c=Y8asw_JBqhNA3bLH6z1PWHAF8cVqRSKIweTNKiw6UAA=" alt="Robot holding a magnifying glass">
-            </div>
-        </section>
+        <ul class="nav-links">
 
-        <section class="how-it-works">
-            <h2>How It Works</h2>
-            <div class="steps-container">
-                <div class="step">
-                    <div class="step-icon">1</div>
-                    <h3>Report</h3>
-                    <p>Tell us about the item you've lost or found. Provide details and a photo.</p>
-                </div>
-                <div class="step">
-                    <div class="step-icon">2</div>
-                    <h3>Match</h3>
-                    <p>Our system automatically searches for a match with existing reports.</p>
-                </div>
-                <div class="step">
-                    <div class="step-icon">3</div>
-                    <h3>Connect</h3>
-                    <p>If a match is found, we'll connect you with the other person to retrieve your item.</p>
-                </div>
-            </div>
-        </section>
-    </main>
+            <li><a href="Home.html">Home</a></li>
 
-    <footer>
-        <p>&copy; 2025 Lost & Found Portal. All rights reserved.</p>
-    </footer>
+            <li><a href="#categories">Categories</a></li>
 
-    <script src="Firstpage.js"></script>
+            <li><a href="#works">How it Works</a></li>
+
+            <li><a href="ContactUs.html">Contact</a></li>
+
+            <li><a href="feedback3.html">Feedback</a></li>
+
+            <li><a href="adminpanel.html">Admin</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li><a class="signup" href="signUp.html">Sign Up</a></li>
+
+        </ul>
+
+        <div class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+Find Lost Items
+
+<span>Quickly & Easily</span>
+
+</h1>
+
+<p>
+
+The easiest platform to report, search and recover lost belongings inside your campus.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="Report.html" class="btn-primary">
+
+Report Item
+
+</a>
+
+<a href="#categories" class="btn-secondary">
+
+Browse Items
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+alt="Hero">
+
+</div>
+
+</section>
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+<h2>Search Lost Item</h2>
+
+<div class="search-box">
+
+<input
+type="text"
+placeholder="Search by item name...">
+
+<button>
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories" id="categories">
+
+<h2>Categories</h2>
+
+<div class="category-grid">
+
+<div class="card">
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+<h3>Electronics</h3>
+
+<p>Mobile, Laptop, Earbuds, Charger</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h3>Wallets</h3>
+
+<p>Wallets, Purse, Money Bag</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-id-card"></i>
+
+<h3>Documents</h3>
+
+<p>ID Card, Aadhaar, PAN Card</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-key"></i>
+
+<h3>Keys</h3>
+
+<p>Bike Keys, Car Keys, Hostel Keys</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+<div class="stat">
+
+<h2>500+</h2>
+
+<p>Registered Users</p>
+
+</div>
+
+<div class="stat">
+
+<h2>250+</h2>
+
+<p>Recovered Items</p>
+
+</div>
+
+<div class="stat">
+
+<h2>95%</h2>
+
+<p>Success Rate</p>
+
+</div>
+
+<div class="stat">
+
+<h2>24×7</h2>
+
+<p>Support</p>
+
+</div>
+
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="works" id="works">
+
+<h2>How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+
+<div>1</div>
+
+<h3>Report</h3>
+
+<p>Submit details of your lost or found item.</p>
+
+</div>
+
+<div class="step">
+
+<div>2</div>
+
+<h3>Search</h3>
+
+<p>Search available reports instantly.</p>
+
+</div>
+
+<div class="step">
+
+<div>3</div>
+
+<h3>Verify</h3>
+
+<p>Admin verifies ownership securely.</p>
+
+</div>
+
+<div class="step">
+
+<div>4</div>
+
+<h3>Return</h3>
+
+<p>Collect your belongings safely.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TESTIMONIAL ================= -->
+
+<section class="testimonial">
+
+<h2>What Students Say</h2>
+
+<div class="testimonial-box">
+
+<p>
+
+⭐ ⭐ ⭐ ⭐ ⭐
+
+<br><br>
+
+"I found my wallet within one day. Amazing experience!"
+
+</p>
+
+<h4>- Aryan </h4>
+
+</div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+<h2>Stay Updated</h2>
+
+<p>Subscribe to receive latest lost & found updates.</p>
+
+<div>
+
+<input type="email" placeholder="Enter Email">
+
+<button>Subscribe</button>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 Lost & Found Portal | Designed with ❤️
+
+</p>
+
+</footer>
+
+<script src="Firstpage.js"></script>
+
 </body>
 </html>

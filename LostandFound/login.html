@@ -3,72 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-        .login-container {
-            background: #ffffff;
-            padding: 20px 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            width: 300px;
-            text-align: center;
-        }
-        .login-container h2 {
-            margin-bottom: 20px;
-            color: #333333;
-        }
-        .login-container input[type="text"],
-        .login-container input[type="password"] {
-            width: 100%;
-            padding: 10px;
-            margin: 10px 0;
-            border: 1px solid #cccccc;
-            border-radius: 4px;
-        }
-        .login-container button {
-            background-color: #007bff;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 4px;
-            cursor: pointer;
-            width: 100%;
-            font-size: 16px;
-        }
-        .login-container button:hover {
-            background-color: #0056b3;
-        }
-        .login-container a {
-            display: block;
-            margin-top: 15px;
-            text-decoration: none;
-            color: #007bff;
-        }
-        .login-container a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    <title>Login | Lost & Found Portal</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
-    <div class="login-container">
-        <h2>Login</h2>
-        <form action="/submit-login" method="post">
-            <input type="text" name="username" placeholder="Username" required>
-            <input type="password" name="password" placeholder="Password" required>
-            <button type="submit">Login</button>
-        </form>
-        <a href="/forgot-password">Forgot Password?</a>
-        <a href="/register">Create an Account</a>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <h1>Lost & Found Portal</h1>
+
+        <p>
+            Welcome back! Login to report lost items,
+            search found belongings and track your requests.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Login">
+
     </div>
-    <script src="login.js"></script>
+
+    <div class="right-panel">
+
+        <div class="login-box">
+
+            <h2>Welcome Back 👋</h2>
+
+            <p>Please login to continue</p>
+
+            <form action="/submit-login" method="POST">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                   <input type="text" id="username" name="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                   <input type="password" id="password" name="password" placeholder="Password" required>
+
+                </div>
+
+                <div class="remember">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Remember Me
+
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+
+                </div>
+
+                <button type="submit">
+
+                    Login
+
+                </button>
+
+            </form>
+
+            <div class="divider">
+
+                OR
+
+            </div>
+
+            <button class="google-btn">
+
+                <i class="fa-brands fa-google"></i>
+
+                Login with Google
+
+            </button>
+
+            <div class="signup">
+
+                Don't have an account?
+
+                <a href="signUp.html">
+
+                    Sign Up
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
 </body>
 </html>

@@ -1,4 +1,4 @@
-<script>
+
   document.addEventListener("DOMContentLoaded", function () {
     const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
@@ -39,4 +39,3 @@
       currentTarget = null;
     });
   });
-</script>
